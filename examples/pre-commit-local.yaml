@@ -1,0 +1,8 @@
+repos:
+  - repo: local
+    hooks:
+      - id: prguard
+        name: PRGuard
+        entry: pytest -q
+        language: system
+        pass_filenames: false
