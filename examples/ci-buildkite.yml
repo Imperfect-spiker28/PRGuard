@@ -1,0 +1,3 @@
+steps:
+  - label: ':python: PRGuard'
+    command: 'pip install -e . pytest && pytest -q'
